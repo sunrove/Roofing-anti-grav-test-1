@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Roofing | Premium Roofing Solutions</title>
+    <meta name="description" content="Apex Roofing provides top-tier roof repair, replacement, and inspection services. Get a free estimate today.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i data-lucide="home"></i>
+                <span>Apex Roofing</span>
+            </a>
+            
+            <nav class="desktop-nav">
+                <a href="#services">Services</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#testimonials">Reviews</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:+15551234567" class="phone-link"><i data-lucide="phone"></i> (555) 123-4567</a>
+                <a href="#contact" class="btn btn-primary">Get a Quote</a>
+                <button class="menu-toggle" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <a href="#services" class="mobile-link">Services</a>
+            <a href="#gallery" class="mobile-link">Gallery</a>
+            <a href="#testimonials" class="mobile-link">Reviews</a>
+            <a href="#contact" class="btn btn-primary btn-full">Get a Quote</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Protect Your Home With A <span>Premium Roof</span></h1>
+                    <p class="hero-subtitle">Expert roof repairs, replacements, and inspections. Designed to last a lifetime and built to withstand any weather. Trusted by hundreds of homeowners.</p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-secondary">Explore Services</a>
+                        <div class="proof">
+                            <i data-lucide="star" class="star"></i>
+                            <i data-lucide="star" class="star"></i>
+                            <i data-lucide="star" class="star"></i>
+                            <i data-lucide="star" class="star"></i>
+                            <i data-lucide="star" class="star"></i>
+                            <span>5.0 based on 150+ Reviews</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Lead Form -->
+                <div class="hero-form-wrapper">
+                    <form class="lead-form" id="heroForm">
+                        <div class="form-header">
+                            <h3>Get a Free Estimate</h3>
+                            <p>Fill out the form below and we'll contact you within 24 hours.</p>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="zip" placeholder="Zip Code" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full btn-animate">Get My Free Estimate</button>
+                        <p class="form-disclaimer">Your information is secure. No spam, ever.</p>
+                        <div class="success-msg hidden">Thanks! We'll be in touch shortly.</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section-header reveal slide-up">
+                    <h2 class="section-title">Our Roofing Services</h2>
+                    <p class="section-subtitle">We use top-tier materials and industry-best techniques to ensure your roof is built to absolute perfection.</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card reveal fade-in" style="--delay: 0.1s">
+                        <div class="service-icon">
+                            <i data-lucide="home"></i>
+                        </div>
+                        <h3>Roof Replacement</h3>
+                        <p>Total tear-off and replacement using premium asphalt, metal, or tile materials. Backed by industry-leading warranties.</p>
+                        <a href="#contact" class="service-link">Learn More <i data-lucide="arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card reveal fade-in" style="--delay: 0.2s">
+                        <div class="service-icon">
+                            <i data-lucide="hammer"></i>
+                        </div>
+                        <h3>Roof Repair</h3>
+                        <p>Fast and reliable repairs for leaks, damaged shingles, and weather damage. We find the source of the problem and fix it fast.</p>
+                        <a href="#contact" class="service-link">Learn More <i data-lucide="arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card reveal fade-in" style="--delay: 0.3s">
+                        <div class="service-icon">
+                            <i data-lucide="check-circle"></i>
+                        </div>
+                        <h3>Free Inspections</h3>
+                        <p>Comprehensive video and drone roof inspections to assess the health of your roof and determine the best plan of action.</p>
+                        <a href="#contact" class="service-link">Learn More <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery section" id="gallery">
+            <div class="container">
+                <div class="section-header reveal scale-up">
+                    <h2 class="section-title">Recent Projects</h2>
+                    <p class="section-subtitle">Take a look at some of the premium roofing systems we've installed recently.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item reveal slide-up" style="--delay: 0.1s">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/gallery_1.png" alt="Shingle Installation">
+                            <div class="gallery-overlay">
+                                <div class="overlay-text">
+                                    <h4>Premium Shingles</h4>
+                                    <p>Full Replacement</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item reveal slide-up" style="--delay: 0.2s">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/gallery_2.png" alt="Metal Roof Installation">
+                            <div class="gallery-overlay">
+                                <div class="overlay-text">
+                                    <h4>Standing Seam Metal</h4>
+                                    <p>Luxury Home</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-cta reveal fade-in" style="--delay: 0.4s">
+                        <div class="cta-card">
+                            <h3>Ready to Transform Your Home?</h3>
+                            <a href="#contact" class="btn btn-primary">Schedule a Consultation</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section" id="testimonials">
+            <div class="container">
+                <div class="section-header reveal slide-up">
+                    <h2 class="section-title">What Our Customers Say</h2>
+                </div>
+                
+                <div class="testimonials-grid">
+                    <div class="testimonial-card reveal drift-right" style="--delay: 0.1s">
+                        <div class="stars">
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                        </div>
+                        <p class="quote">"Absolutely incredible service. They were fast, clean, and the new black metal roof makes our house look entirely brand new. High recommendations!"</p>
+                        <div class="author">
+                            <div class="avatar">JM</div>
+                            <div class="author-details">
+                                <strong>John M.</strong>
+                                <span>Homeowner</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card reveal drift-left" style="--delay: 0.2s">
+                        <div class="stars">
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                        </div>
+                        <p class="quote">"The crew was very professional and knocked out our roof replacement in just under two days. Not a single nail left on the ground. Great company."</p>
+                        <div class="author">
+                            <div class="avatar">SJ</div>
+                            <div class="author-details">
+                                <strong>Sarah J.</strong>
+                                <span>Homeowner</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Deep Contact Section -->
+        <section class="contact-section section" id="contact">
+            <div class="container">
+                <div class="contact-wrapper reveal zoom-in">
+                    <div class="contact-info">
+                        <h2>Ready to Get Started?</h2>
+                        <p>Contact us today for a free, no-obligation estimate and inspection.</p>
+                        
+                        <div class="info-items">
+                            <div class="info-item">
+                                <i data-lucide="phone"></i>
+                                <div>
+                                    <strong>Phone</strong>
+                                    <span>(555) 123-4567</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="mail"></i>
+                                <div>
+                                    <strong>Email</strong>
+                                    <span>hello@apexroofing.com</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="map-pin"></i>
+                                <div>
+                                    <strong>Service Area</strong>
+                                    <span>Greater Metro Area & Surrounding Cities</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <form class="lead-form deep-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="c-name">Name</label>
+                                <input type="text" id="c-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="c-phone">Phone Number</label>
+                                <input type="tel" id="c-phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="c-service">Service Needed</label>
+                                <select id="c-service">
+                                    <option value="replacement">Roof Replacement</option>
+                                    <option value="repair">Roof Repair</option>
+                                    <option value="inspection">Free Inspection</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full btn-animate">Submit Request</button>
+                            <div class="success-msg hidden">Thank you! Your request has been received.</div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i data-lucide="home"></i>
+                    <span>Apex Roofing</span>
+                </a>
+                <p>Licensed, bonded, and insured roofing contractors delivering excellence since 2010.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#testimonials">Reviews</a>
+            </div>
+            <div class="footer-legal">
+                <p>&copy; <span id="year"></span> Apex Roofing. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize icons
+        lucide.createIcons();
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
